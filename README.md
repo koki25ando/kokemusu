@@ -9,7 +9,7 @@ python3 build_privacy.py ../android/docs/play-store/privacy-policy.md > privacy/
 python3 build_privacy.py ../android/docs/play-store/privacy-policy-en.md en > privacy/en/index.html
 ```
 
-英語版は `en/index.html`（日本語版と同じ構成。画面の画像は `img/en/`、Android 版の英語の画面）。日本語版を直したら英語版も合わせる。
+英語版は `en/index.html`（日本語版と同じ構成。画面の画像は `img/en/`、iPhone 版の英語の画面）。日本語版を直したら英語版も合わせる。
 
 紹介動画 `video/` は三野晃門様に外注した PR 動画（`marketing/pr_videos/三野晃門/`）をウェブ用に 720p・約4MB に書き出したもの。日本語版はテロップ入り、英語版はテロップなし版。
 
